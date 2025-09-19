@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farming Calculator</title>
+
+
+
+
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Play - Free Open Source HTML Bootstrap Template by UIdeck">
+  <meta name="description" content="Play - Free Open Source HTML Bootstrap Template by UIdeck Team">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uideck.com/play/">
+  <meta property="og:title" content="Play - Free Open Source HTML Bootstrap Template by UIdeck">
+  <meta property="og:description" content="Play - Free Open Source HTML Bootstrap Template by UIdeck Team">
+  <meta property="og:image" content="https://uideck.com/wp-content/uploads/2021/09/play-meta-bs.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://uideck.com/play/">
+  <meta property="twitter:title" content="Play - Free Open Source HTML Bootstrap Template by UIdeck">
+  <meta property="twitter:description" content="Play - Free Open Source HTML Bootstrap Template by UIdeck Team">
+  <meta property="twitter:image" content="https://uideck.com/wp-content/uploads/2021/09/play-meta-bs.jpg">
+
+  <!--====== Favicon Icon ======-->
+  <link rel="shortcut icon" href="assets/images/logo/logo.jpg" type="image/svg" />
+
+  <!-- ===== All CSS files ===== -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/animate.css" />
+  <link rel="stylesheet" href="assets/css/lineicons.css" />
+  <link rel="stylesheet" href="assets/css/ud-styles.css" />
+
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+    .calculator {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+      max-width: 400px;
+      width: 100%;
+    }
+    #display {
+      width: 100%;
+      height: 60px;
+      font-size: 24px;
+      text-align: right;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    button {
+      height: 60px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #f7f7f7;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #ddd;
+    }
+    .operator {
+      background: #ff9500;
+      color: #fff;
+    }
+    .operator:hover {
+      background: #e08900;
+    }
+    .equal {
+      background: #34c759;
+      color: #fff;
+      grid-column: span 2;
+    }
+    .equal:hover {
+      background: #28a745;
+    }
+    .clear {
+      background: #ff3b30;
+      color: #fff;
+    }
+    .clear:hover {
+      background: #d32f2f;
+    }
+    .notes {
+      margin-top: 20px;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      font-size: 16px;
+      resize: none;
+    }
+  </style>
+
+
+
+
+</head>
+<body>
+
+
+   <!-- ====== Header Start ====== -->
+  <header class="ud-header">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <nav class="navbar navbar-expand-lg">
+            <a class="navbar-brand" href="index.html">
+              <img src="assets/images/logo/logo.jpg" alt="Logo" />
+            </a>
+            <button class="navbar-toggler">
+              <span class="toggler-icon"> </span>
+              <span class="toggler-icon"> </span>
+              <span class="toggler-icon"> </span>
+            </button>
+
+            <div class="navbar-collapse">
+              <ul id="nav" class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="ud-menu-scroll" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="ud-menu-scroll" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="ud-menu-scroll" href="#pricing">News</a>
+                </li>
+                <li class="nav-item">
+                  <a class="ud-menu-scroll" href="#team">Team</a>
+                </li>
+
+                <li class="nav-item nav-item-has-children">
+                  <a href="javascript:void(0)"> Pages </a>
+                  <ul class="ud-submenu">
+                    <li class="ud-submenu-item">
+                      <a href="about.html" class="ud-submenu-link">
+                        About Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="pricing.html" class="ud-submenu-link">
+                        Pricing Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="contact.html" class="ud-submenu-link">
+                        Contact Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="blog.html" class="ud-submenu-link">
+                        Blog Grid Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="blog-details.html" class="ud-submenu-link">
+                        Blog Details Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="login.html" class="ud-submenu-link">
+                        Sign In Page
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="404.html" class="ud-submenu-link">404 Page</a>
+                    </li>
+                  </ul>
+                </li>
+
+                <li class="nav-item nav-item-has-children">
+                  <a href="javascript:void(0)"> Languages</a>
+                  <ul class="ud-submenu">
+                    <li class="ud-submenu-item">
+                      <a href="#" class="ud-submenu-link">
+                        Marathi
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="#" class="ud-submenu-link">
+                        Hindi
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="#" class="ud-submenu-link">
+                        English
+                      </a>
+                    </li>
+                    <li class="ud-submenu-item">
+                      <a href="#" class="ud-submenu-link">
+                        Punjabi
+                      </a>
+                    </li>
+
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <div class="navbar-btn d-none d-sm-inline-block">
+              <a href="login.html" class="ud-main-btn ud-login-btn">
+                Sign In
+              </a>
+              <a class="ud-main-btn ud-white-btn" href="Signup.html">
+                Sign Up
+              </a>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ====== Header End ====== -->
+
+
+  <div class="calculator">
+    <!-- Calculator Display -->
+    <input type="text" id="display" disabled />
+
+    <!-- Calculator Buttons -->
+    <div class="buttons">
+      <button class="clear">C</button>
+      <button>(</button>
+      <button>)</button>
+      <button class="operator">/</button>
+
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button class="operator">*</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button class="operator">-</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button class="operator">+</button>
+
+      <button>0</button>
+      <button>.</button>
+      <button class="equal">=</button>
+    </div>
+
+    <!-- Farming Functions Section -->
+    <div class="buttons" style="margin-top: 20px;">
+      <button id="seedCalc">Seed Cost</button>
+      <button id="fertilizerCalc">Fertilizer</button>
+      <button id="yieldCalc">Yield</button>
+      <button id="profitCalc">Profit</button>
+    </div>
+
+    <!-- Notes Section -->
+    <div class="notes">
+      <label for="notes"><strong>Farming Notes:</strong></label>
+      <textarea id="notes" placeholder="Write notes about crops, costs, etc..."></textarea>
+    </div>
+  </div>
+
+  <script>
+    const display = document.getElementById('display');
+    const buttons = document.querySelectorAll('button');
+
+    // Calculator button functionality
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        if (button.classList.contains('clear')) {
+          display.value = '';
+        } else if (button.classList.contains('equal')) {
+          try {
+            display.value = eval(display.value);
+          } catch {
+            display.value = 'Error';
+          }
+        } else if (!button.id) {
+          display.value += button.textContent;
+        }
+      });
+    });
+
+    // Farming functions
+    document.getElementById('seedCalc').addEventListener('click', () => {
+      alert('Seed cost calculator: Enter quantity * price per unit.');
+    });
+
+    document.getElementById('fertilizerCalc').addEventListener('click', () => {
+      alert('Fertilizer calculator: Enter amount * cost per kg.');
+    });
+
+    document.getElementById('yieldCalc').addEventListener('click', () => {
+      alert('Yield calculator: Enter area * expected yield per unit area.');
+    });
+
+    document.getElementById('profitCalc').addEventListener('click', () => {
+      alert('Profit calculator: Total Revenue - Total Costs.');
+    });
+  </script>
+</body>
+</html>
